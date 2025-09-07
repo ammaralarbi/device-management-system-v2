@@ -1,0 +1,203 @@
+/* تحسينات للهواتف المحمولة - نظام إدارة المخازن */
+
+/* تحسينات عامة للموبايل */
+@media (max-width: 768px) {
+    .container {
+        padding: 0.5rem !important;
+    }
+    
+    /* تحسين الهيدر */
+    .header-mobile {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .header-mobile .flex {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    /* تحسين البطاقات */
+    .card-mobile {
+        margin-bottom: 1rem;
+        padding: 1rem !important;
+    }
+    
+    /* تحسين الجداول */
+    .table-mobile {
+        font-size: 0.75rem;
+    }
+    
+    .table-mobile th,
+    .table-mobile td {
+        padding: 0.5rem !important;
+    }
+    
+    /* إخفاء أعمدة غير مهمة في الموبايل */
+    .hide-mobile {
+        display: none !important;
+    }
+    
+    /* تحسين النماذج */
+    .form-mobile input,
+    .form-mobile select,
+    .form-mobile textarea {
+        font-size: 16px; /* منع التكبير في iOS */
+        padding: 0.75rem;
+    }
+    
+    /* تحسين الأزرار */
+    .btn-mobile {
+        width: 100%;
+        margin-bottom: 0.5rem;
+        padding: 0.75rem;
+        font-size: 0.875rem;
+    }
+    
+    /* تحسين الشبكة */
+    .grid-mobile {
+        grid-template-columns: 1fr !important;
+        gap: 1rem;
+    }
+    
+    /* تحسين SweetAlert للموبايل */
+    .swal2-popup {
+        width: 95% !important;
+        font-size: 0.875rem !important;
+    }
+    
+    .swal2-html-container {
+        font-size: 0.875rem !important;
+    }
+    
+    /* تحسين التبويبات */
+    .tabs-mobile {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .tabs-mobile button {
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem;
+    }
+    
+    /* تحسين الإحصائيات */
+    .stats-mobile {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 0.5rem;
+    }
+    
+    .stats-mobile .text-2xl {
+        font-size: 1.5rem !important;
+    }
+    
+    /* تحسين القوائم المنسدلة */
+    .dropdown-mobile {
+        position: relative;
+    }
+    
+    .dropdown-mobile select {
+        appearance: none;
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+        background-repeat: no-repeat;
+        background-position: left 0.5rem center;
+        background-size: 1rem;
+        padding-left: 2.5rem;
+    }
+}
+
+/* تحسينات للشاشات الصغيرة جداً */
+@media (max-width: 480px) {
+    .text-4xl {
+        font-size: 1.875rem !important;
+    }
+    
+    .text-3xl {
+        font-size: 1.5rem !important;
+    }
+    
+    .text-2xl {
+        font-size: 1.25rem !important;
+    }
+    
+    .text-xl {
+        font-size: 1.125rem !important;
+    }
+    
+    /* تحسين المساحات */
+    .p-8 {
+        padding: 1rem !important;
+    }
+    
+    .p-6 {
+        padding: 0.75rem !important;
+    }
+    
+    .mb-12 {
+        margin-bottom: 2rem !important;
+    }
+    
+    .mb-8 {
+        margin-bottom: 1.5rem !important;
+    }
+    
+    /* تحسين الأزرار الصغيرة */
+    .btn-sm-mobile {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* تحسينات للمناظر الأفقية على الموبايل */
+@media (max-width: 768px) and (orientation: landscape) {
+    .landscape-mobile {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* تحسينات للطباعة */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .print-only {
+        display: block !important;
+    }
+    
+    body {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+    
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+}
+
+/* تحسينات إضافية للتفاعل */
+.touch-target {
+    min-height: 44px; /* الحد الأدنى للمس السهل */
+    min-width: 44px;
+}
+
+.swipe-action {
+    touch-action: pan-x;
+}
+
+/* تحسينات للكيبورد الافتراضي */
+.keyboard-adjust {
+    padding-bottom: 20vh;
+}
+
+/* تحسينات للتمرير */
+.scroll-smooth {
+    scroll-behavior: smooth;
+}
+
+.overflow-touch {
+    -webkit-overflow-scrolling: touch;
+}
